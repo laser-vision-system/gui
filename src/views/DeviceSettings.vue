@@ -109,7 +109,7 @@ const {
   listCameras, viewCamera, stopViewingCamera, setCameraName,
   viewCameraConfig, updateConfiguration,
   setCameraThresholds, setDefaultThreshold, getDefaultThresholds,
-} = useWebSocket(protocol +  'server.laser-vision-system.app/gui_ws');
+} = useWebSocket(protocol + location.hostname + ':8080/gui_ws');
 
 //  Check if the websocket is connected
 const isLive = computed(() => status.value === 'CONNECTED');
